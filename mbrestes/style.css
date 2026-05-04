@@ -1,0 +1,243 @@
+/* ── Reset & Base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fdf6ec;
+  color: #2c2c2c;
+  min-height: 100vh;
+}
+
+/* ── Header ── */
+header {
+  background: linear-gradient(135deg, #c0392b, #e67e22, #27ae60, #2980b9);
+  color: white;
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+
+header h1 { font-size: 2.2rem; letter-spacing: 1px; }
+header p  { margin-top: .5rem; font-size: 1.05rem; opacity: .9; }
+
+/* ── Main Layout ── */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ── Sections ── */
+.form-section,
+.list-section {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  color: #c0392b;
+  border-left: 4px solid #e67e22;
+  padding-left: .75rem;
+}
+
+/* ── Form ── */
+.form-group { margin-bottom: 1.2rem; }
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: .4rem;
+  font-size: .95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: .65rem .9rem;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: .95rem;
+  transition: border-color .2s;
+  background: #fafafa;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #e67e22;
+  background: white;
+}
+
+.radio-group {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: .3rem;
+}
+
+.radio-group label {
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  cursor: pointer;
+}
+
+.checkbox-group label {
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  cursor: pointer;
+}
+
+.checkbox-group a { color: #e67e22; }
+
+/* ── Errors ── */
+.error {
+  display: block;
+  color: #c0392b;
+  font-size: .82rem;
+  margin-top: .3rem;
+  min-height: 1rem;
+}
+
+/* ── Submit Button ── */
+.btn-submit {
+  width: 100%;
+  padding: .85rem;
+  background: linear-gradient(135deg, #c0392b, #e67e22);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: .5px;
+  transition: opacity .2s, transform .1s;
+  margin-top: .5rem;
+}
+
+.btn-submit:hover  { opacity: .9; }
+.btn-submit:active { transform: scale(.98); }
+
+/* ── Success Message ── */
+.success-msg {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #eafaf1;
+  border: 1.5px solid #27ae60;
+  border-radius: 8px;
+  color: #1e8449;
+  font-weight: 600;
+  text-align: center;
+}
+
+.hidden { display: none; }
+
+/* ── List Controls ── */
+.list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.list-header h2 { margin-bottom: 0; }
+
+.controls {
+  display: flex;
+  gap: .6rem;
+  flex-wrap: wrap;
+}
+
+.controls input,
+.controls select {
+  padding: .5rem .8rem;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: .9rem;
+  width: auto;
+}
+
+/* ── Participant Cards ── */
+.participant-list {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+}
+
+.participant-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .9rem 1.1rem;
+  border-radius: 8px;
+  background: #fdf6ec;
+  border-left: 5px solid #e67e22;
+  animation: fadeIn .3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.card-info { display: flex; flex-direction: column; gap: .2rem; }
+.card-name { font-weight: 700; font-size: 1rem; }
+.card-meta { font-size: .85rem; color: #666; }
+
+.badge {
+  display: inline-block;
+  padding: .2rem .6rem;
+  border-radius: 20px;
+  font-size: .75rem;
+  font-weight: 700;
+  color: white;
+  margin-right: .4rem;
+}
+
+.badge-Performer { background: #8e44ad; }
+.badge-Volunteer { background: #27ae60; }
+.badge-Attendee  { background: #2980b9; }
+
+.btn-delete {
+  background: none;
+  border: 1.5px solid #c0392b;
+  color: #c0392b;
+  padding: .35rem .75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: .85rem;
+  transition: background .2s, color .2s;
+  white-space: nowrap;
+}
+
+.btn-delete:hover { background: #c0392b; color: white; }
+
+.empty-msg { color: #999; font-style: italic; text-align: center; padding: 1rem 0; }
+
+/* ── Footer ── */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #888;
+  font-size: .9rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.5rem; }
+  .participant-card { flex-direction: column; align-items: flex-start; gap: .6rem; }
+  .btn-delete { align-self: flex-end; }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Mission Cultural Day</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🌍 World Mission Cultural Day</h1>
+    <p>Register to celebrate cultures from around the world</p>
+  </header>
+
+  <main>
+    <!-- Registration Form -->
+    <section class="form-section">
+      <h2>Event Registration</h2>
+      <form id="registrationForm" novalidate>
+
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" />
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" placeholder="example@email.com" />
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" placeholder="e.g. 0712345678" />
+          <span class="error" id="phoneError"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Gender *</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" value="Male" /> Male</label>
+            <label><input type="radio" name="gender" value="Female" /> Female</label>
+            <label><input type="radio" name="gender" value="Other" /> Other</label>
+          </div>
+          <span class="error" id="genderError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country / Culture Represented *</label>
+          <input type="text" id="country" placeholder="e.g. Kenya, Japan, Brazil" />
+          <span class="error" id="countryError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="participation">Participation Type *</label>
+          <select id="participation">
+            <option value="">-- Select --</option>
+            <option value="Performer">Performer</option>
+            <option value="Volunteer">Volunteer</option>
+            <option value="Attendee">Attendee</option>
+          </select>
+          <span class="error" id="participationError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="requests">Special Requests</label>
+          <textarea id="requests" rows="3" placeholder="Any dietary needs, accessibility requirements, etc."></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="terms" />
+            I agree to the <a href="#">Terms &amp; Conditions</a> *
+          </label>
+          <span class="error" id="termsError"></span>
+        </div>
+
+        <button type="submit" class="btn-submit">Register Now</button>
+      </form>
+
+      <div id="successMsg" class="success-msg hidden">
+        ✅ Registration successful! Welcome to Cultural Day.
+      </div>
+    </section>
+
+    <!-- Registered Participants -->
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Registered Participants</h2>
+        <div class="controls">
+          <input type="text" id="searchInput" placeholder="🔍 Search by name..." />
+          <select id="filterType">
+            <option value="">All Types</option>
+            <option value="Performer">Performer</option>
+            <option value="Volunteer">Volunteer</option>
+            <option value="Attendee">Attendee</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="participantList" class="participant-list">
+        <p class="empty-msg">No registrations yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌐 World Mission Cultural Day &copy; 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
